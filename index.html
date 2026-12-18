@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daftar Tugas - Belajar GitHub Pages</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Daftar Tugas Saya</h1>
+      <button id="theme-toggle" title="Ganti Tema">Mode Gelap</button>
+    </header>
+
+    <p class="subtitle">Situs statis sederhana untuk latihan hosting di GitHub Pages.</p>
+
+    <form id="todo-form">
+      <input type="text" id="todo-input" placeholder="Tulis tugas baru..." required>
+      <button type="submit">Tambah</button>
+    </form>
+
+    <ul id="todo-list"></ul>
+
+    <footer>
+      <span id="task-count">0 tugas tersisa</span>
+      <button id="clear-completed">Hapus Selesai</button>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
